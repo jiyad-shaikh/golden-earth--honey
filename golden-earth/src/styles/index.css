@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: auto; }
+  body {
+    @apply bg-ivory font-sans text-brown antialiased;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, .font-display { font-family: 'Cormorant Garamond', Georgia, serif; }
+  :focus-visible { outline: 2px solid #D9B574; outline-offset: 3px; }
+}
+
+@layer components {
+  .label { @apply font-sans text-[11px] font-medium uppercase tracking-label; }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 font-sans text-[12px] font-medium uppercase tracking-label;
+    transition: background-color .3s, color .3s, transform .3s, border-color .3s;
+  }
+  .btn:active { transform: translateY(1px); }
+  .btn-dark { @apply bg-choc text-champagne hover:bg-brown; }
+  .btn-light { @apply bg-ivory text-choc hover:bg-champagne; }
+  .btn-line { @apply border border-current hover:bg-choc hover:text-champagne hover:border-choc; }
+}
+
+/* Bottle sizing shared by the showcase stage (height driven by viewport) */
+.bottle-img {
+  height: calc(var(--bh) * var(--s, 1));
+  width: auto;
+  max-width: 88vw;
+  object-fit: contain;
+  filter: drop-shadow(0 30px 35px rgba(20, 8, 0, .45));
+}
+.bottle-stage { --bh: 34svh; }
+@media (min-width: 768px) { .bottle-stage { --bh: 66svh; } }
+
+@keyframes rise { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: none; } }
+@keyframes glow { 0%, 100% { opacity: .55; transform: scale(1); } 50% { opacity: .9; transform: scale(1.06); } }
+.rise { opacity: 0; animation: rise 1s cubic-bezier(.2, .7, .2, 1) forwards; }
+.glow { animation: glow 9s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .rise { animation: none; opacity: 1; }
+  .glow { animation: none; }
+  * { transition-duration: .01ms !important; }
+}
