@@ -15,6 +15,7 @@ import saffronSm from '../assets/bottles/saffron-sm.webp';
 export const flavours = [
   {
     id: 'jamun',
+    highlights: ['100% pure & natural','Raw & unfiltered','Single origin'], // taken from the product label
     name: 'Jamun Honey',
     short: 'Jamun',
     description:
@@ -28,6 +29,7 @@ export const flavours = [
   },
   {
     id: 'shilajit',
+    highlights: ['Natural & pure','Infused with genuine shilajit','Himalayan'], // taken from the product label
     name: 'Shilajit Honey',
     short: 'Shilajit',
     description:
@@ -41,6 +43,7 @@ export const flavours = [
   },
   {
     id: 'saffron',
+    highlights: ['100% natural raw honey','Infused with saffron','Premium quality'], // taken from the product label
     name: 'Saffron Honey',
     short: 'Saffron',
     description:
