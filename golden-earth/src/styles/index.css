@@ -81,3 +81,18 @@
   background: radial-gradient(ellipse at 50% 0%, rgba(217, 154, 50, .55), transparent 70%);
   opacity: 0; transition: opacity .45s ease; pointer-events: none; filter: blur(6px);
 }
+
+/* ───────── Shop ───────── */
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Golden light sweep across a product image (hover-capable devices only) */
+.sweep {
+  position: absolute; inset: 0 auto 0 0; width: 40%; pointer-events: none;
+  background: linear-gradient(100deg, transparent, rgba(255, 226, 160, .5), transparent);
+  transform: translateX(-140%) skewX(-12deg);
+}
+@media (hover: hover) {
+  .group:hover .sweep { transform: translateX(340%) skewX(-12deg); transition: transform 1s ease; }
+}
+@media (prefers-reduced-motion: reduce) { .group:hover .sweep { transition: none; transform: translateX(-140%) skewX(-12deg); } }

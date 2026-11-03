@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Search, ShoppingBag, User } from 'lucide-react';
-import { useCart } from '../../context/CartContext.jsx';
+import { Search, User } from 'lucide-react';
+import CartIcon from '../cart/CartIcon.jsx';
 
 const links = [
   { label: 'Home', to: '/' },
@@ -12,7 +12,6 @@ const links = [
 
 export default function LandingNav() {
   const [solid, setSolid] = useState(false);
-  const { count } = useCart();
 
   useEffect(() => {
     const on = () => setSolid(window.scrollY > 40);
@@ -53,14 +52,7 @@ export default function LandingNav() {
         <div className="flex items-center justify-end gap-1.5 md:gap-3">
           <button aria-label="Search" className={icon}><Search size={20} strokeWidth={1.5} /></button>
           <button aria-label="Account" className={icon}><User size={20} strokeWidth={1.5} /></button>
-          <Link to="/shop" aria-label={`Shopping bag, ${count} items`} className={`relative ${icon}`}>
-            <ShoppingBag size={20} strokeWidth={1.5} />
-            {count > 0 && (
-              <span className="absolute -right-0.5 -top-0.5 grid h-4 min-w-4 place-items-center rounded-full bg-champagne px-1 text-[10px] font-semibold text-choc">
-                {count}
-              </span>
-            )}
-          </Link>
+          <CartIcon className={icon} />
         </div>
       </nav>
 
