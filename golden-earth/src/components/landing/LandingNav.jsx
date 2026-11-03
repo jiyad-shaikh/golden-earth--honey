@@ -4,7 +4,7 @@ import { Search, User } from 'lucide-react';
 import CartIcon from '../cart/CartIcon.jsx';
 
 const links = [
-  { label: 'Home', to: '/' },
+  { label: 'Home', to: '/home' },
   { label: 'Shop', to: '/shop' },
   { label: 'Our Story', href: '/#story' },
   { label: 'Contact', href: '/#contact' },

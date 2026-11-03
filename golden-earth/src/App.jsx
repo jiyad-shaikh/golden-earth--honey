@@ -36,11 +36,11 @@ export default function App() {
       <main>
         <Suspense fallback={<div className="min-h-screen bg-choc" />}>
           <Routes>
-            <Route path="/" element={<Home />} />
+            <Route path="/home" element={<Home />} />
             <Route path="/shop" element={<Shop />} />
             <Route path="/product/:slug" element={<ProductDetails />} />
             <Route path="/cart" element={<Cart />} />
-            <Route path="/landing" element={<Landing />} />
+            <Route path="/" element={<Landing />} />
             <Route path="*" element={<Home />} />
           </Routes>
         </Suspense>

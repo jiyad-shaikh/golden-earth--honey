@@ -58,8 +58,8 @@ export default function LandingHero() {
 
           <div data-reveal="cta" className="mt-9 flex flex-wrap gap-3">
             <Link to="/shop" className="btn btn-light">Explore Collection</Link>
-            <a href="/#story" className="btn border border-champagne/60 text-champagne hover:bg-champagne hover:text-choc">
-              Discover Our Story
+            <a href="/home" className="btn border border-champagne/60 text-champagne hover:bg-champagne hover:text-choc">
+              Shop Now
             </a>
           </div>
         </div>
