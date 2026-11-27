@@ -86,7 +86,7 @@ src/
 ### Installation
 
 ```bash
-git clone https://github.com/<your-username>/golden-earth.git
+git clone https://github.com/jiyad-shaikh/golden-earth--honey
 cd golden-earth
 npm install
 ```
