@@ -4,15 +4,15 @@ import jamunSm from '../assets/bottles/jamun-sm.webp';
 import shilajitLg from '../assets/bottles/shilajit-lg.webp';
 import shilajitLabel from '../assets/bottles/shilajit-label.webp';
 import shilajitSm from '../assets/bottles/shilajit-sm.webp';
-import saffronLg from '../assets/bottles/saffron-lg.webp';
-import saffronLabel from '../assets/bottles/saffron-label.webp';
-import saffronSm from '../assets/bottles/saffron-sm.webp';
+import pahadiLg from '../assets/bottles/pahadi-lg.webp';
+import pahadiLabel from '../assets/bottles/pahadi-label.webp';
+import pahadiSm from '../assets/bottles/pahadi-sm.webp';
 
 /**
  * SAMPLE DATA — every price, weight, tag and flavour note below is a placeholder
  * to be replaced. Shape mirrors what a future MongoDB `products` document would hold.
  *
- * - Real photography exists only for Jamun, Shilajit and Saffron; the second image of
+ * - Real photography exists only for Jamun, Shilajit and Pahadi; the second image of
  *   each is a close-up crop of the same label photo. Products with `images: []`
  *   render a typographic placeholder (no invented packaging).
  * - `tags` feed the discovery quiz:
@@ -24,7 +24,7 @@ const img = (src, width, height, alt) => ({ src, width, height, alt });
 export const categories = [
   { id: 'all', label: 'All Honey', accent: '#B98236' },
   { id: 'jamun', label: 'Jamun', accent: '#59345F' },
-  { id: 'saffron', label: 'Saffron', accent: '#D99A32' },
+  { id: 'pahadi', label: 'Pahadi', accent: '#2F6B4F' },
   { id: 'shilajit', label: 'Shilajit', accent: '#30251D' },
   { id: 'acacia', label: 'Acacia', accent: '#E8C98F' },
   { id: 'tulsi', label: 'Tulsi', accent: '#66734A' },
@@ -41,11 +41,11 @@ export const products = [
     availability: 'in_stock', featured: true, tags: ['rich', 'exploration', 'everyday'], sample: true,
   },
   {
-    id: 'saffron', slug: 'saffron-honey', name: 'Saffron Honey', category: 'saffron',
-    description: '100% natural raw honey infused with saffron — warm amber, floral and golden, with threads you can see.',
+    id: 'pahadi', slug: 'pahadi-honey', name: 'Pahadi Honey', category: 'pahadi',
+    description: '100% natural raw honey from the Himalayan wilderness — warm amber, floral and pure, bottled with care.',
     price: 1499, weight: '500 g', weightGrams: 500,
-    images: [img(saffronLg, 780, 1784, 'Saffron Honey bottle, 500 g'), img(saffronLabel, 900, 900, 'Saffron Honey label close-up')],
-    thumbnail: saffronSm, accentColor: '#D99A32', flavourNotes: ['Warm', 'Floral', 'Aromatic'],
+    images: [img(pahadiLg, 568, 1300, 'Pahadi Honey bottle, 500 g'), img(pahadiLabel, 900, 900, 'Pahadi Honey label close-up')],
+    thumbnail: pahadiSm, accentColor: '#2F6B4F', flavourNotes: ['Pure', 'Floral', 'Wild'],
     availability: 'in_stock', featured: true, tags: ['floral', 'rich', 'gifting', 'unique'], sample: true,
   },
   {

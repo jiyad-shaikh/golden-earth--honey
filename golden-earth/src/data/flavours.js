@@ -2,8 +2,8 @@ import jamunLg from '../assets/bottles/jamun-lg.webp';
 import jamunSm from '../assets/bottles/jamun-sm.webp';
 import shilajitLg from '../assets/bottles/shilajit-lg.webp';
 import shilajitSm from '../assets/bottles/shilajit-sm.webp';
-import saffronLg from '../assets/bottles/saffron-lg.webp';
-import saffronSm from '../assets/bottles/saffron-sm.webp';
+import pahadiLg from '../assets/bottles/pahadi-lg.webp';
+import pahadiSm from '../assets/bottles/pahadi-sm.webp';
 
 /**
  * Single source of truth for every flavour.
@@ -42,18 +42,18 @@ export const flavours = [
     image: { lg: shilajitLg, sm: shilajitSm, w: 1037, h: 1728 },
   },
   {
-    id: 'saffron',
-    highlights: ['100% natural raw honey','Infused with saffron','Premium quality'], // taken from the product label
-    name: 'Saffron Honey',
-    short: 'Saffron',
+    id: 'pahadi',
+    highlights: ['100% natural raw honey','From the Himalayan wilderness','Premium quality'], // taken from the product label
+    name: 'Pahadi Honey',
+    short: 'Pahadi',
     description:
-      '100% natural raw honey infused with saffron — warm amber, floral and golden, with threads you can see.',
-    accent: '#C2641E',
+      '100% natural raw honey from the Himalayan wilderness — warm amber, floral and pure, bottled with care.',
+    accent: '#2F6B4F',
     bg: 'radial-gradient(ellipse at 70% 45%, #D9B574 0%, #B98236 42%, #7a4713 100%)',
     weight: '500 g',
     price: 1499,
     scale: 1,
-    image: { lg: saffronLg, sm: saffronSm, w: 780, h: 1784 },
+    image: { lg: pahadiLg, sm: pahadiSm, w: 568, h: 1300 },
   },
   { id: 'wildflower', name: 'Wildflower Honey', short: 'Wildflower', accent: '#D99A32', weight: '500 g', price: 599, image: null },
   { id: 'tulsi', name: 'Tulsi Honey', short: 'Tulsi', accent: '#66734A', weight: '500 g', price: 749, image: null },

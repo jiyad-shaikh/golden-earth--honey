@@ -4,7 +4,7 @@ import { gsap } from '../../animations/gsapConfig.js';
 import usePrefersReducedMotion from '../../hooks/usePrefersReducedMotion.js';
 import HoneyScene from './HoneyScene.jsx';
 
-const VARIETIES = ['Jamun', 'Saffron', 'Shilajit', 'Wildflower', 'Tulsi', 'Acacia', 'Multiflora'];
+const VARIETIES = ['Jamun', 'Pahadi', 'Shilajit', 'Wildflower', 'Tulsi', 'Acacia', 'Multiflora'];
 
 export default function LandingHero() {
   const root = useRef(null);

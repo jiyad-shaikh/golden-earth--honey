@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { flavours } from '../../data/flavours.js';
 
-const [jamun, shilajit, saffron] = ['jamun', 'shilajit', 'saffron'].map((id) => flavours.find((f) => f.id === id));
+const [jamun, shilajit, pahadi] = ['jamun', 'shilajit', 'pahadi'].map((id) => flavours.find((f) => f.id === id));
 const delay = (s) => ({ animationDelay: `${s}s` });
 
 export default function Hero() {
@@ -31,13 +31,13 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* Bottle trio: saffron in front, jamun + shilajit flanking */}
+        {/* Bottle trio: pahadi in front, jamun + shilajit flanking */}
         <div className="rise relative h-[52svh] md:col-span-5 md:-ml-24 md:h-[80svh]" style={delay(0.35)}>
           <img src={jamun.image.sm} width={jamun.image.w} height={jamun.image.h} alt={jamun.name}
             className="absolute bottom-[6%] left-[-4%] h-[58%] w-auto -rotate-6 drop-shadow-[0_25px_30px_rgba(40,15,0,.45)]" />
           <img src={shilajit.image.sm} width={shilajit.image.w} height={shilajit.image.h} alt={shilajit.name}
             className="absolute bottom-[8%] right-[-6%] h-[62%] w-auto rotate-6 drop-shadow-[0_25px_30px_rgba(40,15,0,.45)]" />
-          <img src={saffron.image.lg} width={saffron.image.w} height={saffron.image.h} alt={saffron.name}
+          <img src={pahadi.image.lg} width={pahadi.image.w} height={pahadi.image.h} alt={pahadi.name}
             fetchpriority="high"
             className="absolute bottom-0 left-1/2 z-10 h-[94%] w-auto -translate-x-1/2 drop-shadow-[0_35px_40px_rgba(40,15,0,.5)]" />
         </div>

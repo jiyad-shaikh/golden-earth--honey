@@ -24,7 +24,7 @@ export default function OurStory() {
           {/* TODO: replace with the real brand story, sourcing regions and production details */}
           <div className="mt-8 space-y-5 text-[17px] leading-relaxed text-brown/85">
             <p>Golden Earth begins with a simple belief: the best honey needs the least interference. Raw, unfiltered and single origin, each variety is bottled to keep its colour, texture and character.</p>
-            <p>From the dark, floral depth of jamun to Himalayan shilajit and hand-infused saffron, every jar is a distinct taste of place — presented as beautifully as it deserves.</p>
+            <p>From the dark, floral depth of jamun to Himalayan shilajit and wild Pahadi honey from the mountains, every jar is a distinct taste of place — presented as beautifully as it deserves.</p>
           </div>
         </div>
       </div>

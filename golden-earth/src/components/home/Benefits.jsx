@@ -4,7 +4,7 @@ const items = [
   ['100% pure & natural', 'Honey in its natural state, with nothing added to the base.'],
   ['Raw & unfiltered', 'Left unfiltered, so the honey keeps its true colour and texture.'],
   ['Single origin', 'Each variety is sourced from one origin, never blended for sameness.'],
-  ['Genuine infusions', 'Shilajit and saffron are infused into raw honey — not flavoured.'],
+  ['Genuine infusions', 'Shilajit is infused into raw honey, and Pahadi honey comes straight from the Himalayas — nothing flavoured.'],
 ];
 
 export default function Benefits() {
