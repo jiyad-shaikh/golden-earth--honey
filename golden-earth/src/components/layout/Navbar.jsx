@@ -32,7 +32,7 @@ export default function Navbar() {
     <header className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${tone}`}>
       <nav className="mx-auto flex h-16 max-w-[1500px] items-center justify-between px-5 md:h-20 md:px-10" aria-label="Primary">
         <Link to="/home" className="font-display text-2xl font-semibold tracking-wide md:text-3xl">
-          Golden <span className="italic font-normal">Earth</span>
+          Honey <span className="italic font-normal">Heaven</span>
         </Link>
 
         <ul className="hidden items-center gap-10 md:flex">

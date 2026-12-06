@@ -1,6 +1,6 @@
-# Golden Earth
+# Honey Heaven
 
-Golden Earth is a premium, experience-led honey storefront built with React. It combines a warm editorial visual language with interactive product discovery, animated product showcases, a shopping cart flow, and a Three.js-powered landing experience.
+Honey Heaven is a premium, experience-led honey storefront built with React. It combines a warm editorial visual language with interactive product discovery, animated product showcases, a shopping cart flow, and a Three.js-powered landing experience.
 
 The application currently runs as a self-contained frontend using local product, flavour, and review data. It is structured so an API can be connected later through the `VITE_API_URL` environment variable.
 
@@ -135,11 +135,11 @@ Vite only exposes variables prefixed with `VITE_` to client-side code. Do not pl
 
 <!-- Replace these paths or add hosted image URLs after uploading the repository to GitHub. -->
 
-![Golden Earth landing page](./public/screenshots/landing-page.png)
+![Honey Heaven landing page](./public/screenshots/landing-page.png)
 
-![Golden Earth home page](./public/screenshots/homepage.png)
+![Honey Heaven home page](./public/screenshots/homepage.png)
 
-![Golden Earth cart](./public/screenshots/cart.png)
+![Honey Heaven cart](./public/screenshots/cart.png)
 
 ## Available scripts
 

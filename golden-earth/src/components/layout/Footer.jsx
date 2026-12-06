@@ -42,7 +42,7 @@ export default function Footer() {
           {/* TODO: replace with real details */}
           <ul className="space-y-2 text-cream/85">
             <li>hello@yourdomain.com</li>
-            <li>+91 00000 00000</li>
+            <li>+91 8779732414</li>
           </ul>
           <h3 className="label mb-3 mt-9 text-champagne/60">Follow</h3>
           <ul className="flex gap-5 text-cream/85">
@@ -53,7 +53,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="border-t border-champagne/15 px-6 py-6 text-center text-xs text-champagne/50">
-        © {new Date().getFullYear()} Golden Earth. All rights reserved.
+        © {new Date().getFullYear()} Honey Heaven. All rights reserved.
       </div>
     </footer>
   );

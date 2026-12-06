@@ -12,7 +12,7 @@ export default function Benefits() {
     <section className="bg-choc px-6 py-24 text-cream md:px-10 md:py-36">
       <div className="mx-auto grid max-w-[1500px] gap-14 md:grid-cols-12">
         <h2 className="font-display text-5xl leading-[0.95] text-champagne md:col-span-5 md:text-7xl">
-          Why choose <span className="italic">Golden Earth</span>
+          Why choose <span className="italic">Honey Heaven</span>
         </h2>
         <ol className="md:col-span-6 md:col-start-7">
           {items.map(([title, text], i) => (

@@ -42,7 +42,7 @@ export default function ShopHero() {
 
       <div className="mx-auto grid w-full max-w-[1500px] items-center gap-6 px-6 pb-20 pt-28 md:grid-cols-[1.05fr_1fr] md:px-10 md:pt-24">
         <div>
-          <p {...rise(0.1)} className={`label mb-6 text-champagne ${rise(0).className}`}>The Golden Earth Collection</p>
+          <p {...rise(0.1)} className={`label mb-6 text-champagne ${rise(0).className}`}>The Honey Heaven Collection</p>
           <h1 {...rise(0.2)} className="rise font-display text-[clamp(3.4rem,8vw,8.5rem)] font-medium leading-[0.9] tracking-tight text-ivory">
             Find Your <span className="block italic text-champagne">Golden.</span>
           </h1>

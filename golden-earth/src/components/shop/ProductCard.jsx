@@ -10,7 +10,8 @@ import ProductVisual from './ProductVisual.jsx';
  * devices (tailwind `hoverOnlyWhenSupported`); on touch everything essential is always visible.
  */
 function ProductCard({ product }) {
-  const hasPhoto = product.images.length > 0;
+  const hasPhoto = (product.photos?.length ?? 0) > 0 || product.images.length > 0;
+  const isFullBleed = (product.photos?.length ?? 0) > 0; // jar photos fill the frame; cut-outs get padding + shadow
   const soldOut = product.availability !== 'in_stock';
   const href = `/product/${product.slug}`;
 
@@ -25,8 +26,8 @@ function ProductCard({ product }) {
         className="relative block aspect-[4/5] overflow-hidden"
         style={{ background: `linear-gradient(160deg, ${product.accentColor}26 0%, #F7F0E4 72%)` }}
       >
-        <div className={`absolute inset-0 transition duration-700 ease-out group-hover:-translate-y-1 group-hover:scale-[1.02] ${hasPhoto ? 'p-7' : ''}`}>
-          <ProductVisual product={product} className={hasPhoto ? 'drop-shadow-[0_18px_20px_rgba(56,35,22,.35)]' : ''} />
+        <div className={`absolute inset-0 transition duration-700 ease-out group-hover:-translate-y-1 group-hover:scale-[1.02] ${hasPhoto && !isFullBleed ? 'p-7' : ''}`}>
+          <ProductVisual product={product} className={hasPhoto && !isFullBleed ? 'drop-shadow-[0_18px_20px_rgba(56,35,22,.35)]' : ''} />
         </div>
         <span className="sweep" aria-hidden="true" />
         <span className="label absolute left-4 top-4 flex items-center gap-2 text-brown/70">

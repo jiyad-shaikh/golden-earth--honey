@@ -38,7 +38,7 @@ export default function LandingNav() {
         aria-label="Primary"
       >
         <Link to="/landing" className="font-display text-2xl font-semibold tracking-wide text-champagne md:text-3xl">
-          Golden <span className="font-normal italic">Earth</span>
+          Honey <span className="font-normal italic">Heaven</span>
         </Link>
 
         <ul className="hidden items-center gap-10 md:flex">

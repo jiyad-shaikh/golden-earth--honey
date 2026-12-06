@@ -6,7 +6,7 @@
 import { MAX_QTY } from '../config/shop.js';
 import { lookup } from './productService.js';
 
-export const CART_KEY = 'goldenearth.cart.v1';
+export const CART_KEY = 'honeyheaven.cart.v1';
 
 export const clampQty = (n) => Math.min(MAX_QTY, Math.max(1, Math.floor(Number(n)) || 1));
 export const isPurchasable = (p) => !!p && p.availability === 'in_stock';

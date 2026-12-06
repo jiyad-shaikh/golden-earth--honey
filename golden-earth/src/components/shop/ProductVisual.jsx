@@ -3,7 +3,9 @@
  * exists yet (never an invented bottle).
  */
 export default function ProductVisual({ product, index = 0, compact = false, className = '', fit = 'contain', eager = false }) {
-  const image = product.images?.[index];
+  // Honey Heaven jar photos (full-bleed scenes) win over the transparent cut-outs, which only the hero 3D showcase uses.
+  const isPhoto = product.photos?.length > 0;
+  const image = (isPhoto ? product.photos : product.images)?.[index];
   if (!image) {
     if (index > 0) return null;
     return (
@@ -20,6 +22,8 @@ export default function ProductVisual({ product, index = 0, compact = false, cla
       </div>
     );
   }
+  // Full-bleed photos fill their frame: drop the inset padding / drop-shadow meant for cut-out bottles.
+  const cls = isPhoto ? className.split(' ').filter((c) => c && !/^(p[xytblr]?-|drop-shadow)/.test(c)).join(' ') : className;
   return (
     <img
       src={image.src}
@@ -29,7 +33,7 @@ export default function ProductVisual({ product, index = 0, compact = false, cla
       loading={eager ? 'eager' : 'lazy'}
       decoding="async"
       draggable="false"
-      className={`h-full w-full ${fit === 'cover' ? 'object-cover' : 'object-contain'} ${className}`}
+      className={`h-full w-full ${isPhoto || fit === 'cover' ? 'object-cover' : 'object-contain'} ${cls}`}
     />
   );
 }
